@@ -1,0 +1,4 @@
+flask
+flask-cors
+tavily-python
+langchain-nvidia-ai-endpoints
